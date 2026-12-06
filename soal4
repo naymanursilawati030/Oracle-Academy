@@ -1,0 +1,11 @@
+// a. Syntax error
+int x = 5          // titik koma hilang
+System.out.println(x);
+
+// b. Logic error
+int a = 80, b = 90;
+double average = a + b / 2;      // seharusnya (a + b) / 2
+
+// c. Exception
+int[] data = new int[3];
+data[3] = 10;                    // ArrayIndexOutOfBoundsException
